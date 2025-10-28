@@ -25,8 +25,3 @@ O app conta com três seções principais:
 3. **Favoritos:** Mostra os itens marcados com estrela pelo usuário.  
 4. **Detalhes:** Mostra imagem, sinopse e informações completas sobre a produção.  
 5. **Créditos:** Exibe as informações da API e do grupo.
-
----
-
-Se quiser, eu posso te montar também as **outras páginas da Wiki** (tipo a *Análise da API*, *Mapa de Navegação* e *Créditos e Referências*), prontinhas pra copiar e colar no GitHub.  
-Quer que eu te mande essas próximas?
