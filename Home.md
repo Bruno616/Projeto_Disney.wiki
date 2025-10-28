@@ -10,7 +10,7 @@ O aplicativo foi desenvolvido com foco em design simples e intuitivo, permitindo
 O principal objetivo do projeto é consumir uma API real e exibir seus dados em uma interface funcional e interativa, simulando o comportamento de uma plataforma de streaming.  
 Além disso, busca:
 
-- Praticar o consumo de APIs em **JavaScript**;  
+- Praticar o consumo de APIs em **Json**;  
 - Trabalhar com **navegação entre telas**;  
 - Aplicar conceitos de **design responsivo e usabilidade**;  
 - Reforçar a **organização modular** (uma classe/página por arquivo).
